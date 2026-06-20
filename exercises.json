@@ -1,0 +1,767 @@
+[
+  {
+    "id": "barpath_21s_curl",
+    "name": "21s Curl",
+    "category": "Arms",
+    "subcategory": "Biceps",
+    "primaryMuscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_21s_curl_male.webp",
+      "female": "images/barpath_21s_curl_female.webp"
+    }
+  },
+  {
+    "id": "barpath_banded_curl",
+    "name": "Banded Curl",
+    "category": "Arms",
+    "subcategory": "Biceps",
+    "primaryMuscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Resistance Band"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_banded_curl_male.webp",
+      "female": "images/barpath_banded_curl_female.webp"
+    }
+  },
+  {
+    "id": "barpath_banded_triceps_extension",
+    "name": "Banded Triceps Extension",
+    "category": "Arms",
+    "subcategory": "Triceps",
+    "primaryMuscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Resistance Band"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_banded_triceps_extension_male.webp",
+      "female": "images/barpath_banded_triceps_extension_female.webp"
+    }
+  },
+  {
+    "id": "barpath_banded_triceps_pushdown",
+    "name": "Banded Triceps Pushdown",
+    "category": "Arms",
+    "subcategory": "Triceps",
+    "primaryMuscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Resistance Band"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_banded_triceps_pushdown_male.webp",
+      "female": "images/barpath_banded_triceps_pushdown_female.webp"
+    }
+  },
+  {
+    "id": "barpath_45_degree_back_extension",
+    "name": "45-Degree Back Extension",
+    "category": "Back",
+    "subcategory": "Extension",
+    "primaryMuscles": [
+      "Lower Back",
+      "Glutes"
+    ],
+    "equipment": [
+      "45° Hyperextension Bench"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_45_degree_back_extension_male.webp",
+      "female": "images/barpath_45_degree_back_extension_female.webp"
+    }
+  },
+  {
+    "id": "barpath_around_the_world_pull_up",
+    "name": "Around-the-World Pull-Up",
+    "category": "Back",
+    "subcategory": "Pull-Up",
+    "primaryMuscles": [
+      "Lats"
+    ],
+    "equipment": [
+      "Pull-Up Bar"
+    ],
+    "difficulty": "advanced",
+    "image": {
+      "male": "images/barpath_around_the_world_pull_up_male.webp",
+      "female": "images/barpath_around_the_world_pull_up_female.webp"
+    }
+  },
+  {
+    "id": "barpath_assisted_pull_up_machine",
+    "name": "Assisted Pull-Up Machine",
+    "category": "Back",
+    "subcategory": "Pull-Up",
+    "primaryMuscles": [
+      "Lats",
+      "Biceps"
+    ],
+    "equipment": [
+      "Machine"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_assisted_pull_up_machine_male.webp",
+      "female": "images/barpath_assisted_pull_up_machine_female.webp"
+    }
+  },
+  {
+    "id": "barpath_back_extension_hyperextension",
+    "name": "Back Extension (Hyperextension)",
+    "category": "Back",
+    "subcategory": "Extension",
+    "primaryMuscles": [
+      "Lower Back",
+      "Glutes"
+    ],
+    "equipment": [
+      "Hyperextension Bench"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_back_extension_hyperextension_male.webp",
+      "female": "images/barpath_back_extension_hyperextension_female.webp"
+    }
+  },
+  {
+    "id": "barpath_advanced_tuck_planche",
+    "name": "Advanced Tuck Planche",
+    "category": "Calisthenics",
+    "subcategory": "Push",
+    "primaryMuscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Parallettes"
+    ],
+    "difficulty": "advanced",
+    "image": {
+      "male": "images/barpath_advanced_tuck_planche_male.webp",
+      "female": "images/barpath_advanced_tuck_planche_female.webp"
+    }
+  },
+  {
+    "id": "barpath_arch_hold",
+    "name": "Arch Hold",
+    "category": "Calisthenics",
+    "subcategory": "Hold",
+    "primaryMuscles": [
+      "Posterior Chain"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_arch_hold_male.webp",
+      "female": "images/barpath_arch_hold_female.webp"
+    }
+  },
+  {
+    "id": "barpath_archer_pull_up",
+    "name": "Archer Pull-Up",
+    "category": "Calisthenics",
+    "subcategory": "Pull",
+    "primaryMuscles": [
+      "Lats",
+      "Biceps"
+    ],
+    "equipment": [
+      "Pull-Up Bar"
+    ],
+    "difficulty": "advanced",
+    "image": {
+      "male": "images/barpath_archer_pull_up_male.webp",
+      "female": "images/barpath_archer_pull_up_female.webp"
+    }
+  },
+  {
+    "id": "barpath_cossack_squat_hold",
+    "name": "Cossack Squat Hold",
+    "category": "Calisthenics",
+    "subcategory": "Lower",
+    "primaryMuscles": [
+      "Adductors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_cossack_squat_hold_male.webp",
+      "female": "images/barpath_cossack_squat_hold_female.webp"
+    }
+  },
+  {
+    "id": "barpath_air_bike_sprint",
+    "name": "Air Bike Sprint",
+    "category": "Cardio",
+    "subcategory": "Bike",
+    "primaryMuscles": [
+      "Full Body Cardio"
+    ],
+    "equipment": [
+      "Air Bike"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_air_bike_sprint_male.webp",
+      "female": "images/barpath_air_bike_sprint_female.webp"
+    }
+  },
+  {
+    "id": "barpath_backward_run",
+    "name": "Backward Run",
+    "category": "Cardio",
+    "subcategory": "Plyo",
+    "primaryMuscles": [
+      "Cardio"
+    ],
+    "equipment": [
+      "None"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_backward_run_male.webp",
+      "female": "images/barpath_backward_run_female.webp"
+    }
+  },
+  {
+    "id": "barpath_bounding",
+    "name": "Bounding",
+    "category": "Cardio",
+    "subcategory": "Plyo",
+    "primaryMuscles": [
+      "Quads",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_bounding_male.webp",
+      "female": "images/barpath_bounding_female.webp"
+    }
+  },
+  {
+    "id": "barpath_carioca",
+    "name": "Carioca",
+    "category": "Cardio",
+    "subcategory": "Plyo",
+    "primaryMuscles": [
+      "Hips",
+      "Cardio"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_carioca_male.webp",
+      "female": "images/barpath_carioca_female.webp"
+    }
+  },
+  {
+    "id": "barpath_archer_push_up",
+    "name": "Archer Push-Up",
+    "category": "Chest",
+    "subcategory": "Bodyweight",
+    "primaryMuscles": [
+      "Chest"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "advanced",
+    "image": {
+      "male": "images/barpath_archer_push_up_male.webp",
+      "female": "images/barpath_archer_push_up_female.webp"
+    }
+  },
+  {
+    "id": "barpath_barbell_bench_press",
+    "name": "Barbell Bench Press",
+    "category": "Chest",
+    "subcategory": "Barbell Press",
+    "primaryMuscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_barbell_bench_press_male.webp",
+      "female": "images/barpath_barbell_bench_press_female.webp"
+    }
+  },
+  {
+    "id": "barpath_cable_crossover",
+    "name": "Cable Crossover",
+    "category": "Chest",
+    "subcategory": "Fly",
+    "primaryMuscles": [
+      "Chest"
+    ],
+    "equipment": [
+      "Cable"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_cable_crossover_male.webp",
+      "female": "images/barpath_cable_crossover_female.webp"
+    }
+  },
+  {
+    "id": "barpath_cable_fly_high_to_low",
+    "name": "Cable Fly (High to Low)",
+    "category": "Chest",
+    "subcategory": "Fly",
+    "primaryMuscles": [
+      "Lower Chest"
+    ],
+    "equipment": [
+      "Cable"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_cable_fly_high_to_low_male.webp",
+      "female": "images/barpath_cable_fly_high_to_low_female.webp"
+    }
+  },
+  {
+    "id": "barpath_assault_bike",
+    "name": "Assault Bike",
+    "category": "Conditioning",
+    "subcategory": "Cardio",
+    "primaryMuscles": [
+      "Full Body Cardio"
+    ],
+    "equipment": [
+      "Air Bike"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_assault_bike_male.webp",
+      "female": "images/barpath_assault_bike_female.webp"
+    }
+  },
+  {
+    "id": "barpath_atlas_stone_lift",
+    "name": "Atlas Stone Lift",
+    "category": "Conditioning",
+    "subcategory": "Strongman",
+    "primaryMuscles": [
+      "Full Body"
+    ],
+    "equipment": [
+      "Atlas Stone"
+    ],
+    "difficulty": "advanced",
+    "image": {
+      "male": "images/barpath_atlas_stone_lift_male.webp",
+      "female": "images/barpath_atlas_stone_lift_female.webp"
+    }
+  },
+  {
+    "id": "barpath_axle_deadlift",
+    "name": "Axle Deadlift",
+    "category": "Conditioning",
+    "subcategory": "Strongman",
+    "primaryMuscles": [
+      "Back",
+      "Glutes"
+    ],
+    "equipment": [
+      "Axle"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_axle_deadlift_male.webp",
+      "female": "images/barpath_axle_deadlift_female.webp"
+    }
+  },
+  {
+    "id": "barpath_battle_ropes",
+    "name": "Battle Ropes",
+    "category": "Conditioning",
+    "subcategory": "Ropes",
+    "primaryMuscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Battle Ropes"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_battle_ropes_male.webp",
+      "female": "images/barpath_battle_ropes_female.webp"
+    }
+  },
+  {
+    "id": "barpath_ab_wheel_rollout",
+    "name": "Ab Wheel Rollout",
+    "category": "Core",
+    "subcategory": "Anti-Ext",
+    "primaryMuscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Ab Wheel"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_ab_wheel_rollout_male.webp",
+      "female": "images/barpath_ab_wheel_rollout_female.webp"
+    }
+  },
+  {
+    "id": "barpath_back_lever",
+    "name": "Back Lever",
+    "category": "Core",
+    "subcategory": "Advanced",
+    "primaryMuscles": [
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bar"
+    ],
+    "difficulty": "advanced",
+    "image": {
+      "male": "images/barpath_back_lever_male.webp",
+      "female": "images/barpath_back_lever_female.webp"
+    }
+  },
+  {
+    "id": "barpath_banded_anti_rotation_press",
+    "name": "Banded Anti-Rotation Press",
+    "category": "Core",
+    "subcategory": "Anti-Rot",
+    "primaryMuscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Resistance Band"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_banded_anti_rotation_press_male.webp",
+      "female": "images/barpath_banded_anti_rotation_press_female.webp"
+    }
+  },
+  {
+    "id": "barpath_bicycle_crunch",
+    "name": "Bicycle Crunch",
+    "category": "Core",
+    "subcategory": "Crunch",
+    "primaryMuscles": [
+      "Abs",
+      "Obliques"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_bicycle_crunch_male.webp",
+      "female": "images/barpath_bicycle_crunch_female.webp"
+    }
+  },
+  {
+    "id": "barpath_1_5_squat",
+    "name": "1.5 Squat",
+    "category": "Lower Body",
+    "subcategory": "Squat",
+    "primaryMuscles": [
+      "Quads",
+      "Glutes"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_1_5_squat_male.webp",
+      "female": "images/barpath_1_5_squat_female.webp"
+    }
+  },
+  {
+    "id": "barpath_ankle_bounce",
+    "name": "Ankle Bounce",
+    "category": "Lower Body",
+    "subcategory": "Calf",
+    "primaryMuscles": [
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_ankle_bounce_male.webp",
+      "female": "images/barpath_ankle_bounce_female.webp"
+    }
+  },
+  {
+    "id": "barpath_atg_split_squat",
+    "name": "ATG Split Squat",
+    "category": "Lower Body",
+    "subcategory": "Lunge",
+    "primaryMuscles": [
+      "Quads",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_atg_split_squat_male.webp",
+      "female": "images/barpath_atg_split_squat_female.webp"
+    }
+  },
+  {
+    "id": "barpath_b_stance_romanian_deadlift",
+    "name": "B-Stance Romanian Deadlift",
+    "category": "Lower Body",
+    "subcategory": "Hinge",
+    "primaryMuscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_b_stance_romanian_deadlift_male.webp",
+      "female": "images/barpath_b_stance_romanian_deadlift_female.webp"
+    }
+  },
+  {
+    "id": "barpath_90_90_hip_stretch",
+    "name": "90/90 Hip Stretch",
+    "category": "Mobility",
+    "subcategory": "Mobility",
+    "primaryMuscles": [
+      "Hips"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_90_90_hip_stretch_male.webp",
+      "female": "images/barpath_90_90_hip_stretch_female.webp"
+    }
+  },
+  {
+    "id": "barpath_ankle_cars",
+    "name": "Ankle CARs",
+    "category": "Mobility",
+    "subcategory": "Mobility",
+    "primaryMuscles": [
+      "Ankles"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_ankle_cars_male.webp",
+      "female": "images/barpath_ankle_cars_female.webp"
+    }
+  },
+  {
+    "id": "barpath_banded_hamstring_stretch",
+    "name": "Banded Hamstring Stretch",
+    "category": "Mobility",
+    "subcategory": "Stretch",
+    "primaryMuscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Resistance Band"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_banded_hamstring_stretch_male.webp",
+      "female": "images/barpath_banded_hamstring_stretch_female.webp"
+    }
+  },
+  {
+    "id": "barpath_banded_hip_cars",
+    "name": "Banded Hip CARs",
+    "category": "Mobility",
+    "subcategory": "Mobility",
+    "primaryMuscles": [
+      "Hip Joint"
+    ],
+    "equipment": [
+      "Resistance Band"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_banded_hip_cars_male.webp",
+      "female": "images/barpath_banded_hip_cars_female.webp"
+    }
+  },
+  {
+    "id": "barpath_clean_and_jerk",
+    "name": "Clean and Jerk",
+    "category": "Olympic",
+    "subcategory": "C&J",
+    "primaryMuscles": [
+      "Full Body Power"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "advanced",
+    "image": {
+      "male": "images/barpath_clean_and_jerk_male.webp",
+      "female": "images/barpath_clean_and_jerk_female.webp"
+    }
+  },
+  {
+    "id": "barpath_clean_pull",
+    "name": "Clean Pull",
+    "category": "Olympic",
+    "subcategory": "Clean",
+    "primaryMuscles": [
+      "Back",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_clean_pull_male.webp",
+      "female": "images/barpath_clean_pull_female.webp"
+    }
+  },
+  {
+    "id": "barpath_hang_clean",
+    "name": "Hang Clean",
+    "category": "Olympic",
+    "subcategory": "Clean",
+    "primaryMuscles": [
+      "Full Body Power"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "advanced",
+    "image": {
+      "male": "images/barpath_hang_clean_male.webp",
+      "female": "images/barpath_hang_clean_female.webp"
+    }
+  },
+  {
+    "id": "barpath_kettlebell_snatch",
+    "name": "Kettlebell Snatch",
+    "category": "Olympic",
+    "subcategory": "Kettlebell",
+    "primaryMuscles": [
+      "Full Body"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "difficulty": "advanced",
+    "image": {
+      "male": "images/barpath_kettlebell_snatch_male.webp",
+      "female": "images/barpath_kettlebell_snatch_female.webp"
+    }
+  },
+  {
+    "id": "barpath_3_way_shoulder_raise",
+    "name": "3-Way Shoulder Raise",
+    "category": "Shoulders",
+    "subcategory": "Lateral",
+    "primaryMuscles": [
+      "Delts"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_3_way_shoulder_raise_male.webp",
+      "female": "images/barpath_3_way_shoulder_raise_female.webp"
+    }
+  },
+  {
+    "id": "barpath_arnold_press",
+    "name": "Arnold Press",
+    "category": "Shoulders",
+    "subcategory": "Press",
+    "primaryMuscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_arnold_press_male.webp",
+      "female": "images/barpath_arnold_press_female.webp"
+    }
+  },
+  {
+    "id": "barpath_barbell_power_shrug",
+    "name": "Barbell Power Shrug",
+    "category": "Shoulders",
+    "subcategory": "Traps",
+    "primaryMuscles": [
+      "Traps"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "intermediate",
+    "image": {
+      "male": "images/barpath_barbell_power_shrug_male.webp",
+      "female": "images/barpath_barbell_power_shrug_female.webp"
+    }
+  },
+  {
+    "id": "barpath_barbell_shrug",
+    "name": "Barbell Shrug",
+    "category": "Shoulders",
+    "subcategory": "Traps",
+    "primaryMuscles": [
+      "Traps"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "beginner",
+    "image": {
+      "male": "images/barpath_barbell_shrug_male.webp",
+      "female": "images/barpath_barbell_shrug_female.webp"
+    }
+  }
+]
