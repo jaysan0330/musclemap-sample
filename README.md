@@ -5,7 +5,7 @@ A **free 44-exercise sample** of [MuscleMap](https://barpathapp.com/musclemap/):
 version, worked muscles highlighted) plus audited difficulty. This is the exact data + art that
 powers the [BarPath](https://barpathapp.com) iOS app.
 
-> This repo is a sample for evaluation. The full dataset is **557 curated exercises + 1,114
+> This repo is a sample for evaluation. The full dataset is **565 curated exercises + 1,130
 > illustrations**, actively maintained (new exercises added throughout the year).
 
 ![sample illustrations](images/barpath_21s_curl_male.webp) &nbsp; ![sample illustrations](images/barpath_21s_curl_female.webp)
@@ -25,7 +25,7 @@ console.log(squat.image.female);                   // -> images/..._female.webp
 
 ## Get the full dataset
 - **API (always the latest):** RapidAPI — *MuscleMap Exercise Database* (free tier: 500 req/mo).
-- **One-time download (557 exercises + 1,114 full-res illustrations):** [Gumroad](https://traidmaster.gumroad.com/l/wnibhw) — $99 indie / $299 agency, includes a year of updates.
+- **One-time download (565 exercises + 1,130 full-res illustrations):** [Gumroad](https://traidmaster.gumroad.com/l/wnibhw) — $99 indie / $299 agency, includes a year of updates.
 - More: https://barpathapp.com/musclemap/
 
 ## License
